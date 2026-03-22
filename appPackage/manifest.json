@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "0.1.0",
+  "id": "PLACEHOLDER_NEEDS_AZURE_REGISTRATION",
+  "developer": {
+    "name": "MarginEdge MCP",
+    "websiteUrl": "https://github.com/atthewm/marginedge-teams-bot",
+    "privacyUrl": "https://github.com/atthewm/marginedge-teams-bot/blob/main/SECURITY.md",
+    "termsOfUseUrl": "https://github.com/atthewm/marginedge-teams-bot/blob/main/LICENSE"
+  },
+  "name": {
+    "short": "MarginEdge Ops",
+    "full": "MarginEdge Back Office Operations Bot"
+  },
+  "description": {
+    "short": "Query MarginEdge back office data from Teams",
+    "full": "AI powered bot for querying MarginEdge data: invoices, vendors, products, categories. Powered by the MarginEdge MCP Server."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#2B5797",
+  "bots": [
+    {
+      "botId": "PLACEHOLDER_NEEDS_AZURE_REGISTRATION",
+      "scopes": ["personal", "team", "groupChat"],
+      "commandLists": [
+        {
+          "scopes": ["personal", "team", "groupChat"],
+          "commands": [
+            { "title": "health", "description": "Run a system health check" },
+            { "title": "invoices", "description": "Show recent invoices" },
+            { "title": "vendors", "description": "List all vendors" },
+            { "title": "products", "description": "List all products" },
+            { "title": "categories", "description": "List product categories" },
+            { "title": "status", "description": "Check authentication status" },
+            { "title": "help", "description": "Show available commands" }
+          ]
+        }
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": []
+}
